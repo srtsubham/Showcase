@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     let b = 0;
     if (a) {
-        a.on('scroll', (e) => {   //Version 9.993
+        a.on('scroll', (e) => {   //Version 9.995
         
             b = e.velocity || 0;
         }); 
